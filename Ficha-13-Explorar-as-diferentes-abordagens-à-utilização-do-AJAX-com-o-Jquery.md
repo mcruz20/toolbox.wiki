@@ -1,0 +1,1 @@
+Nesta ficha aprendemos uma nova "programação" com a utilização de "AJAX" juntamente com Jquery. Foi feito um site em que os dados foram carregados de outra página com JSON. Com isso, foram adquiridos de alguns conhecimentos de como podemos fazer um website dinâmico.
