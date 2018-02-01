@@ -1,0 +1,1 @@
+Na ficha 3 recriámos o site da UMa, utilizando flexbox's e algumas classes do mesmo.
