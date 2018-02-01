@@ -1,0 +1,1 @@
+Nesta ficha começamos a explorar um pouco a programação com Javascript com a adoção da sua biblioteca "Jquery". Para tal, este código deve vir no fim de cada página ".html" e deverá ser começado com "<script>".  Vimos um exemplo de como podemos utilizar o jquery, no âmbito de conseguirmos aumentar e reduzir algo com apenas um clique.
