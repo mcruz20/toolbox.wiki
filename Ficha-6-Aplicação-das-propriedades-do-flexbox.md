@@ -1,0 +1,1 @@
+Nesta ficha, como na anterior, recordei as propriedades do flexbox, utilizando-as de diferentes maneiras de forma a melhorar o meu conhecimento acerca do flexbox e das suas propriedades principais.
