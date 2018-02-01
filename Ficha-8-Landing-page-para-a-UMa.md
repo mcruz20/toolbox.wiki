@@ -1,0 +1,1 @@
+Nesta ficha utilizei os meus conhecimentos acerca de "flexbox" e criei uma landing page para o site da UMa.
