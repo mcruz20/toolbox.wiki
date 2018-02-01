@@ -1,0 +1,1 @@
+Nesta ficha, como na anterior, utilizamos as propriedades do flexbox, mas desta vez com as grelhas e uma série de "containers", "rows" e "columns" do boostrap 4.
