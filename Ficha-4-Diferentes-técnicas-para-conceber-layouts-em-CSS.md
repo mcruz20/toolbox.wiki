@@ -1,0 +1,1 @@
+Nesta ficha recriamos a estrutura dada na ficha através de "float","Flexbox" e "Grid". Adicionamos uma border no css com várias cores distintas para sabermos como fica a estrutura do site. 
