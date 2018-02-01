@@ -1,0 +1,1 @@
+Nesta ficha utilizamos o "jquery" para aprendermos os seus eventos, significando que com um clique do rato, segue-se a execução de um conjunto de operações que alteram o estado dos elementos. Ainda fizemos um formulário utilizando o "VueJS" e uns eventos com os mesmos.
