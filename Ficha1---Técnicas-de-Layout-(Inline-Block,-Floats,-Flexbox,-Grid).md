@@ -1,0 +1,1 @@
+Na Ficha 1 foi feito várias secções utilizando as diferentes técnicas de layout: Inline-block, Float, Flexbox e Grid, de maneira a ser visível as diferenças entre cada um.
