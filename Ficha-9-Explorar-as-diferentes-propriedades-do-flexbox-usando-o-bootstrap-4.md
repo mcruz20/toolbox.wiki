@@ -1,0 +1,1 @@
+Nesta ficha utilizei as diferentes propriedades do "flexbox" mas desta vez com "bootstrap 4". Foi usado uma livraria do boostrap 4, a CDN (content delivery network).
