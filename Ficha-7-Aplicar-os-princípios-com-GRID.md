@@ -1,0 +1,1 @@
+Diferente da ficha 3, nesta ficha em vez de recriarmos o site da UMa através de flexbox, foi utilizada a técnica de layout "Grid". Foram utilizadas muitas propriedades da Grid e com isso, a melhor compreensão de como podemos e devemos utilizar as grids.
